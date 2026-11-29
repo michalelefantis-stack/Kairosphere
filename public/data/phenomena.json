@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:57:48.854532Z",
+  "generatedAt": "2026-11-29T15:24:16.925335Z",
   "horizonDays": 7,
   "counts": {
-    "total": 7,
-    "active": 6,
+    "total": 9,
+    "active": 8,
     "byTier": {
-      "2": 4,
+      "2": 6,
       "3": 2,
       "4": 1
     },
     "byBand": {
       "high": 0,
       "medium": 3,
-      "low": 3,
+      "low": 5,
       "speculative": 1
     },
     "sourced": {
-      "collected": 64,
-      "reconciled": 64,
+      "collected": 66,
+      "reconciled": 66,
       "byTier": {
         "1": 56,
-        "2": 4,
+        "2": 6,
         "3": 2,
         "4": 2
       }
@@ -31,7 +31,7 @@
     {
       "id": "citizen-5c23737ea3",
       "name": "Monarch Overwintering Roosts",
-      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 91% through the typical window, with 339 reports in the last two weeks.",
+      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 92% through the typical window, with 339 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦋",
       "tier": 3,
@@ -47,14 +47,14 @@
       "uncertaintyDays": 10.5,
       "confidence": 0.486,
       "baseConfidence": 0.85,
-      "lastVerifiedAt": "2026-11-29T05:57:41.087677Z",
+      "lastVerifiedAt": "2026-11-29T15:24:11.755091Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=48662",
           "kind": "citizen",
-          "retrievedAt": "2026-11-29T05:57:41.087677Z",
-          "note": "11887 research-grade records in region; peak week 45; 339 in last 14 days."
+          "retrievedAt": "2026-11-29T15:24:11.755091Z",
+          "note": "11888 research-grade records in region; peak week 45; 339 in last 14 days."
         }
       ],
       "sensitivity": "public",
@@ -65,7 +65,7 @@
     {
       "id": "citizen-03be958229",
       "name": "Christmas Island Red Crab Migration",
-      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 49% through the typical window, with 12 reports in the last two weeks.",
+      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 50% through the typical window, with 12 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦀",
       "tier": 3,
@@ -81,13 +81,13 @@
       "uncertaintyDays": 8.75,
       "confidence": 0.378,
       "baseConfidence": 0.614,
-      "lastVerifiedAt": "2026-11-29T05:57:41.087677Z",
+      "lastVerifiedAt": "2026-11-29T15:24:11.755091Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
           "kind": "citizen",
-          "retrievedAt": "2026-11-29T05:57:41.087677Z",
+          "retrievedAt": "2026-11-29T15:24:11.755091Z",
           "note": "352 research-grade records in region; peak week 48; 12 in last 14 days."
         }
       ],
@@ -97,121 +97,39 @@
       "recurrence": "annual, observed"
     },
     {
-      "id": "aurora-2ee4556f0a",
-      "name": "Aurora over Yellowknife",
-      "description": "OVATION puts auroral visibility at 36% overhead tonight. Planetary Kp is forecast to peak near 3.33 on 29 Nov 06:00 UTC. Clear skies and darkness still decide it.",
+      "id": "aurora-fe4bd10df1",
+      "name": "Aurora over Murmansk",
+      "description": "OVATION puts auroral visibility at 20% overhead tonight. Planetary Kp is forecast to peak near 3 on 30 Nov 00:00 UTC. Clear skies and darkness still decide it.",
       "category": "Atmospheric Phenomenon",
       "emoji": "🌌",
       "tier": 2,
       "coordinates": [
-        62.454,
-        -114.3718
+        68.9585,
+        33.0827
       ],
-      "locationHint": "Yellowknife",
-      "country": "Canada",
-      "windowStart": "2026-11-29T05:57:35.857212Z",
-      "windowEnd": "2026-12-02T05:57:35.857212Z",
-      "peak": "2026-11-29T06:00:00Z",
+      "locationHint": "Murmansk",
+      "country": "Russia",
+      "windowStart": "2026-11-29T15:24:06.069719Z",
+      "windowEnd": "2026-12-02T15:24:06.069719Z",
+      "peak": "2026-11-30T00:00:00Z",
       "uncertaintyDays": 0.5,
-      "confidence": 0.659,
-      "baseConfidence": 0.61,
-      "lastVerifiedAt": "2026-11-29T05:52:00Z",
+      "confidence": 0.486,
+      "baseConfidence": 0.45,
+      "lastVerifiedAt": "2026-11-29T15:18:00Z",
       "sources": [
         {
           "name": "NOAA SWPC OVATION Aurora Model",
           "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
           "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857197Z",
-          "note": "30-minute nowcast; forecast time 2026-11-29T06:50:00Z."
+          "retrievedAt": "2026-11-29T15:24:06.069700Z",
+          "note": "30-minute nowcast; forecast time 2026-11-29T16:21:00Z."
         },
         {
           "name": "NOAA SWPC Planetary K-index Forecast",
           "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
           "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857201Z",
-          "note": "3-day outlook, peak Kp 3.33."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-bf7b3092c4",
-      "name": "Aurora over Fairbanks",
-      "description": "OVATION puts auroral visibility at 26% overhead tonight. Planetary Kp is forecast to peak near 3.33 on 29 Nov 06:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        64.8378,
-        -147.7164
-      ],
-      "locationHint": "Fairbanks",
-      "country": "United States",
-      "windowStart": "2026-11-29T05:57:35.857212Z",
-      "windowEnd": "2026-12-02T05:57:35.857212Z",
-      "peak": "2026-11-29T06:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.551,
-      "baseConfidence": 0.51,
-      "lastVerifiedAt": "2026-11-29T05:52:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857197Z",
-          "note": "30-minute nowcast; forecast time 2026-11-29T06:50:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857201Z",
-          "note": "3-day outlook, peak Kp 3.33."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-aef1e155cf",
-      "name": "Aurora over Reykjavik",
-      "description": "OVATION puts auroral visibility at 12% overhead tonight. Planetary Kp is forecast to peak near 3.33 on 29 Nov 06:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        64.1466,
-        -21.9426
-      ],
-      "locationHint": "Reykjavik",
-      "country": "Iceland",
-      "windowStart": "2026-11-29T05:57:35.857212Z",
-      "windowEnd": "2026-12-02T05:57:35.857212Z",
-      "peak": "2026-11-29T06:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.4,
-      "baseConfidence": 0.37,
-      "lastVerifiedAt": "2026-11-29T05:52:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857197Z",
-          "note": "30-minute nowcast; forecast time 2026-11-29T06:50:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857201Z",
-          "note": "3-day outlook, peak Kp 3.33."
+          "retrievedAt": "2026-11-29T15:24:06.069707Z",
+          "note": "3-day outlook, peak Kp 3."
         }
       ],
       "sensitivity": "public",
@@ -222,7 +140,7 @@
     {
       "id": "aurora-18a7dcc768",
       "name": "Aurora over Tromso",
-      "description": "OVATION puts auroral visibility at 10% overhead tonight. Planetary Kp is forecast to peak near 3.33 on 29 Nov 06:00 UTC. Clear skies and darkness still decide it.",
+      "description": "OVATION puts auroral visibility at 17% overhead tonight. Planetary Kp is forecast to peak near 3 on 30 Nov 00:00 UTC. Clear skies and darkness still decide it.",
       "category": "Atmospheric Phenomenon",
       "emoji": "🌌",
       "tier": 2,
@@ -232,27 +150,191 @@
       ],
       "locationHint": "Tromso",
       "country": "Norway",
-      "windowStart": "2026-11-29T05:57:35.857212Z",
-      "windowEnd": "2026-12-02T05:57:35.857212Z",
-      "peak": "2026-11-29T06:00:00Z",
+      "windowStart": "2026-11-29T15:24:06.069719Z",
+      "windowEnd": "2026-12-02T15:24:06.069719Z",
+      "peak": "2026-11-30T00:00:00Z",
       "uncertaintyDays": 0.5,
-      "confidence": 0.378,
-      "baseConfidence": 0.35,
-      "lastVerifiedAt": "2026-11-29T05:52:00Z",
+      "confidence": 0.454,
+      "baseConfidence": 0.42,
+      "lastVerifiedAt": "2026-11-29T15:18:00Z",
       "sources": [
         {
           "name": "NOAA SWPC OVATION Aurora Model",
           "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
           "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857197Z",
-          "note": "30-minute nowcast; forecast time 2026-11-29T06:50:00Z."
+          "retrievedAt": "2026-11-29T15:24:06.069700Z",
+          "note": "30-minute nowcast; forecast time 2026-11-29T16:21:00Z."
         },
         {
           "name": "NOAA SWPC Planetary K-index Forecast",
           "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
           "kind": "model",
-          "retrievedAt": "2026-11-29T05:57:35.857201Z",
-          "note": "3-day outlook, peak Kp 3.33."
+          "retrievedAt": "2026-11-29T15:24:06.069707Z",
+          "note": "3-day outlook, peak Kp 3."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
+    },
+    {
+      "id": "aurora-efe20b29e6",
+      "name": "Aurora over Abisko",
+      "description": "OVATION puts auroral visibility at 16% overhead tonight. Planetary Kp is forecast to peak near 3 on 30 Nov 00:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        68.3494,
+        18.8303
+      ],
+      "locationHint": "Abisko",
+      "country": "Sweden",
+      "windowStart": "2026-11-29T15:24:06.069719Z",
+      "windowEnd": "2026-12-02T15:24:06.069719Z",
+      "peak": "2026-11-30T00:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.443,
+      "baseConfidence": 0.41,
+      "lastVerifiedAt": "2026-11-29T15:18:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069700Z",
+          "note": "30-minute nowcast; forecast time 2026-11-29T16:21:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069707Z",
+          "note": "3-day outlook, peak Kp 3."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
+    },
+    {
+      "id": "aurora-5163597af8",
+      "name": "Aurora over Rovaniemi",
+      "description": "OVATION puts auroral visibility at 16% overhead tonight. Planetary Kp is forecast to peak near 3 on 30 Nov 00:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        66.5039,
+        25.7294
+      ],
+      "locationHint": "Rovaniemi",
+      "country": "Finland",
+      "windowStart": "2026-11-29T15:24:06.069719Z",
+      "windowEnd": "2026-12-02T15:24:06.069719Z",
+      "peak": "2026-11-30T00:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.443,
+      "baseConfidence": 0.41,
+      "lastVerifiedAt": "2026-11-29T15:18:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069700Z",
+          "note": "30-minute nowcast; forecast time 2026-11-29T16:21:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069707Z",
+          "note": "3-day outlook, peak Kp 3."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
+    },
+    {
+      "id": "aurora-bf7b3092c4",
+      "name": "Aurora over Fairbanks",
+      "description": "OVATION puts auroral visibility at 13% overhead tonight. Planetary Kp is forecast to peak near 3 on 30 Nov 00:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        64.8378,
+        -147.7164
+      ],
+      "locationHint": "Fairbanks",
+      "country": "United States",
+      "windowStart": "2026-11-29T15:24:06.069719Z",
+      "windowEnd": "2026-12-02T15:24:06.069719Z",
+      "peak": "2026-11-30T00:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.411,
+      "baseConfidence": 0.38,
+      "lastVerifiedAt": "2026-11-29T15:18:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069700Z",
+          "note": "30-minute nowcast; forecast time 2026-11-29T16:21:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069707Z",
+          "note": "3-day outlook, peak Kp 3."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
+    },
+    {
+      "id": "aurora-2ee4556f0a",
+      "name": "Aurora over Yellowknife",
+      "description": "OVATION puts auroral visibility at 11% overhead tonight. Planetary Kp is forecast to peak near 3 on 30 Nov 00:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        62.454,
+        -114.3718
+      ],
+      "locationHint": "Yellowknife",
+      "country": "Canada",
+      "windowStart": "2026-11-29T15:24:06.069719Z",
+      "windowEnd": "2026-12-02T15:24:06.069719Z",
+      "peak": "2026-11-30T00:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.389,
+      "baseConfidence": 0.36,
+      "lastVerifiedAt": "2026-11-29T15:18:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069700Z",
+          "note": "30-minute nowcast; forecast time 2026-11-29T16:21:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-11-29T15:24:06.069707Z",
+          "note": "3-day outlook, peak Kp 3."
         }
       ],
       "sensitivity": "public",
