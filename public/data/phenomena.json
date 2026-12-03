@@ -1,27 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:16:44.240174Z",
+  "generatedAt": "2026-12-03T14:40:56.666716Z",
   "horizonDays": 7,
   "counts": {
-    "total": 5,
-    "active": 5,
+    "total": 2,
+    "active": 2,
     "byTier": {
-      "2": 2,
-      "3": 2,
+      "3": 1,
       "4": 1
     },
     "byBand": {
       "high": 0,
-      "medium": 1,
-      "low": 3,
+      "medium": 0,
+      "low": 1,
       "speculative": 1
     },
     "sourced": {
-      "collected": 63,
-      "reconciled": 63,
+      "collected": 61,
+      "reconciled": 61,
       "byTier": {
         "1": 56,
-        "2": 2,
         "3": 2,
         "4": 3
       }
@@ -29,43 +27,9 @@
   },
   "events": [
     {
-      "id": "citizen-5c23737ea3",
-      "name": "Monarch Overwintering Roosts",
-      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 99% through the typical window, with 264 reports in the last two weeks.",
-      "category": "Animal Migration",
-      "emoji": "🦋",
-      "tier": 3,
-      "coordinates": [
-        19.6,
-        -100.3
-      ],
-      "locationHint": "Michoacan oyamel forests",
-      "country": "Mexico",
-      "windowStart": "2026-10-22T00:00:00Z",
-      "windowEnd": "2026-12-03T00:00:00Z",
-      "peak": "2026-11-05T00:00:00Z",
-      "uncertaintyDays": 10.5,
-      "confidence": 0.486,
-      "baseConfidence": 0.85,
-      "lastVerifiedAt": "2026-12-02T10:16:42.265119Z",
-      "sources": [
-        {
-          "name": "iNaturalist observations",
-          "url": "https://api.inaturalist.org/v1/observations?taxon_id=48662",
-          "kind": "citizen",
-          "retrievedAt": "2026-12-02T10:16:42.265119Z",
-          "note": "11922 research-grade records in region; peak week 45; 264 in last 14 days."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "regional",
-      "consent": "",
-      "recurrence": "annual, observed"
-    },
-    {
       "id": "citizen-03be958229",
       "name": "Christmas Island Red Crab Migration",
-      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 58% through the typical window, with 11 reports in the last two weeks.",
+      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 62% through the typical window, with 11 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦀",
       "tier": 3,
@@ -81,13 +45,13 @@
       "uncertaintyDays": 8.75,
       "confidence": 0.369,
       "baseConfidence": 0.599,
-      "lastVerifiedAt": "2026-12-02T10:16:42.265119Z",
+      "lastVerifiedAt": "2026-12-03T14:40:54.562062Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
           "kind": "citizen",
-          "retrievedAt": "2026-12-02T10:16:42.265119Z",
+          "retrievedAt": "2026-12-03T14:40:54.562062Z",
           "note": "352 research-grade records in region; peak week 48; 11 in last 14 days."
         }
       ],
@@ -113,7 +77,7 @@
       "windowEnd": "2026-12-11T00:00:00Z",
       "peak": null,
       "uncertaintyDays": 3.33,
-      "confidence": 0.085,
+      "confidence": 0.084,
       "baseConfidence": 0.85,
       "lastVerifiedAt": "2025-12-05T00:00:00Z",
       "sources": [
@@ -129,88 +93,6 @@
       "precision": "point",
       "consent": "Organised by the Nagaland state tourism department.",
       "recurrence": "fixed"
-    },
-    {
-      "id": "aurora-3d43e7c769",
-      "name": "Aurora over Fairbanks",
-      "description": "OVATION puts auroral visibility at 15% overhead tonight. Planetary Kp is forecast to peak near 5 on 04 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        64.8378,
-        -147.7164
-      ],
-      "locationHint": "Fairbanks",
-      "country": "United States",
-      "windowStart": "2026-12-02T10:15:51.788084Z",
-      "windowEnd": "2026-12-05T10:15:51.788084Z",
-      "peak": "2026-12-04T03:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.432,
-      "baseConfidence": 0.4,
-      "lastVerifiedAt": "2026-12-02T10:07:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-02T10:15:51.788069Z",
-          "note": "30-minute nowcast; forecast time 2026-12-02T11:15:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-02T10:15:51.788074Z",
-          "note": "3-day outlook, peak Kp 5."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-9014b7b64e",
-      "name": "Aurora over Yellowknife",
-      "description": "OVATION puts auroral visibility at 9% overhead tonight. Planetary Kp is forecast to peak near 5 on 04 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        62.454,
-        -114.3718
-      ],
-      "locationHint": "Yellowknife",
-      "country": "Canada",
-      "windowStart": "2026-12-02T10:15:51.788084Z",
-      "windowEnd": "2026-12-05T10:15:51.788084Z",
-      "peak": "2026-12-04T03:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.367,
-      "baseConfidence": 0.34,
-      "lastVerifiedAt": "2026-12-02T10:07:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-02T10:15:51.788069Z",
-          "note": "30-minute nowcast; forecast time 2026-12-02T11:15:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-02T10:15:51.788074Z",
-          "note": "3-day outlook, peak Kp 5."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
     }
   ]
 }
