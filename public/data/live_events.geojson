@@ -16,7 +16,7 @@
         "emoji": "🦀",
         "category": "Animal Migration",
         "categoryLabel": "Animal Migration",
-        "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 62% through the typical window, with 11 reports in the last two weeks.",
+        "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 64% through the typical window, with 11 reports in the last two weeks.",
         "locationHint": "Christmas Island",
         "geocodedAddress": "Australia",
         "sourceUrl": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
@@ -49,6 +49,81 @@
         "endUtc": "2026-12-11T00:00:00Z",
         "confidence": 0.084,
         "isWithinLiveWindow": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aurora-e5017db540",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.7164,
+          64.8378
+        ]
+      },
+      "properties": {
+        "name": "Aurora over Fairbanks",
+        "emoji": "🌌",
+        "category": "Atmospheric Phenomenon",
+        "categoryLabel": "Atmospheric Phenomenon",
+        "description": "OVATION puts auroral visibility at 32% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 05 Dec 03:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Fairbanks",
+        "geocodedAddress": "United States",
+        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+        "startUtc": "2026-12-04T08:52:43.586623Z",
+        "endUtc": "2026-12-07T08:52:43.586623Z",
+        "confidence": 0.616,
+        "isWithinLiveWindow": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aurora-cd94d0ca2c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.3718,
+          62.454
+        ]
+      },
+      "properties": {
+        "name": "Aurora over Yellowknife",
+        "emoji": "🌌",
+        "category": "Atmospheric Phenomenon",
+        "categoryLabel": "Atmospheric Phenomenon",
+        "description": "OVATION puts auroral visibility at 26% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 05 Dec 03:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Yellowknife",
+        "geocodedAddress": "Canada",
+        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+        "startUtc": "2026-12-04T08:52:43.586623Z",
+        "endUtc": "2026-12-07T08:52:43.586623Z",
+        "confidence": 0.551,
+        "isWithinLiveWindow": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "astro-meteor-f0c7aca1cd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.7548,
+          -23.0294
+        ]
+      },
+      "properties": {
+        "name": "Geminids Meteor Shower",
+        "emoji": "☄️",
+        "category": "Cosmic Event",
+        "categoryLabel": "Cosmic Event",
+        "description": "Peak rate around 150 meteors/hour under ideal conditions. Dark skies at peak — near-ideal viewing.",
+        "locationHint": "Atacama Desert (ALMA plateau)",
+        "geocodedAddress": "Chile",
+        "sourceUrl": "https://www.willbell.com/math/mc1.htm",
+        "startUtc": "2026-12-11T02:00:00Z",
+        "endUtc": "2026-12-17T02:00:00Z",
+        "confidence": 0.966,
+        "isWithinLiveWindow": false
       }
     }
   ]
