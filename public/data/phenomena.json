@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:12:34.805695Z",
+  "generatedAt": "2026-12-13T01:50:30.001612Z",
   "horizonDays": 7,
   "counts": {
-    "total": 5,
-    "active": 5,
+    "total": 4,
+    "active": 4,
     "byTier": {
       "1": 1,
-      "2": 2,
+      "2": 1,
       "3": 2
     },
     "byBand": {
       "high": 1,
-      "medium": 2,
-      "low": 1,
+      "medium": 0,
+      "low": 2,
       "speculative": 1
     },
     "sourced": {
-      "collected": 62,
-      "reconciled": 62,
+      "collected": 61,
+      "reconciled": 61,
       "byTier": {
         "1": 56,
-        "2": 2,
+        "2": 1,
         "3": 2,
         "4": 2
       }
@@ -31,7 +31,7 @@
     {
       "id": "citizen-5c23737ea3",
       "name": "Monarch Overwintering Roosts",
-      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 92% through the typical window, with 108 reports in the last two weeks.",
+      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 93% through the typical window, with 112 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦋",
       "tier": 3,
@@ -47,14 +47,14 @@
       "uncertaintyDays": 14.0,
       "confidence": 0.425,
       "baseConfidence": 0.85,
-      "lastVerifiedAt": "2026-12-12T09:12:30.741479Z",
+      "lastVerifiedAt": "2026-12-13T01:50:25.776572Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=48662",
           "kind": "citizen",
-          "retrievedAt": "2026-12-12T09:12:30.741479Z",
-          "note": "12004 research-grade records in region; peak week 45; 108 in last 14 days."
+          "retrievedAt": "2026-12-13T01:50:25.776572Z",
+          "note": "12012 research-grade records in region; peak week 45; 112 in last 14 days."
         }
       ],
       "sensitivity": "public",
@@ -65,7 +65,7 @@
     {
       "id": "citizen-03be958229",
       "name": "Christmas Island Red Crab Migration",
-      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 87% through the typical window, with 0 reports in the last two weeks.",
+      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 89% through the typical window, with 0 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦀",
       "tier": 3,
@@ -81,13 +81,13 @@
       "uncertaintyDays": 8.75,
       "confidence": 0.165,
       "baseConfidence": 0.268,
-      "lastVerifiedAt": "2026-12-12T09:12:30.741479Z",
+      "lastVerifiedAt": "2026-12-13T01:50:25.776572Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
           "kind": "citizen",
-          "retrievedAt": "2026-12-12T09:12:30.741479Z",
+          "retrievedAt": "2026-12-13T01:50:25.776572Z",
           "note": "353 research-grade records in region; peak week 48; 0 in last 14 days."
         }
       ],
@@ -115,20 +115,20 @@
       "uncertaintyDays": 0.5,
       "confidence": 0.966,
       "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-12T09:12:24.685430Z",
+      "lastVerifiedAt": "2026-12-13T01:50:19.862995Z",
       "sources": [
         {
           "name": "Meeus, Astronomical Algorithms (2nd ed.)",
           "url": "https://www.willbell.com/math/mc1.htm",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-12T09:12:24.680481Z",
+          "retrievedAt": "2026-12-13T01:50:19.857861Z",
           "note": "Computed locally; no feed involved."
         },
         {
           "name": "IMO Meteor Shower Calendar",
           "url": "https://www.imo.net/resources/calendar/",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-12T09:12:24.680489Z",
+          "retrievedAt": "2026-12-13T01:50:19.857869Z",
           "note": "Peak dates are stable year to year; ZHR is the published nominal rate."
         }
       ],
@@ -138,79 +138,38 @@
       "recurrence": "annual"
     },
     {
-      "id": "aurora-97b301e095",
-      "name": "Aurora over Fairbanks",
-      "description": "OVATION puts auroral visibility at 23% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 13 Dec 21:00 UTC. Clear skies and darkness still decide it.",
+      "id": "aurora-8c8bbde1bf",
+      "name": "Aurora over Reykjavik",
+      "description": "OVATION puts auroral visibility at 11% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 13 Dec 21:00 UTC. Clear skies and darkness still decide it.",
       "category": "Atmospheric Phenomenon",
       "emoji": "🌌",
       "tier": 2,
       "coordinates": [
-        64.8378,
-        -147.7164
+        64.1466,
+        -21.9426
       ],
-      "locationHint": "Fairbanks",
-      "country": "United States",
-      "windowStart": "2026-12-12T09:12:24.873706Z",
-      "windowEnd": "2026-12-15T09:12:24.873706Z",
+      "locationHint": "Reykjavik",
+      "country": "Iceland",
+      "windowStart": "2026-12-13T01:50:20.048796Z",
+      "windowEnd": "2026-12-16T01:50:20.048796Z",
       "peak": "2026-12-13T21:00:00Z",
       "uncertaintyDays": 0.5,
-      "confidence": 0.519,
-      "baseConfidence": 0.48,
-      "lastVerifiedAt": "2026-12-12T09:07:00Z",
+      "confidence": 0.389,
+      "baseConfidence": 0.36,
+      "lastVerifiedAt": "2026-12-13T01:42:00Z",
       "sources": [
         {
           "name": "NOAA SWPC OVATION Aurora Model",
           "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
           "kind": "model",
-          "retrievedAt": "2026-12-12T09:12:24.873691Z",
-          "note": "30-minute nowcast; forecast time 2026-12-12T10:08:00Z."
+          "retrievedAt": "2026-12-13T01:50:20.048778Z",
+          "note": "30-minute nowcast; forecast time 2026-12-13T02:57:00Z."
         },
         {
           "name": "NOAA SWPC Planetary K-index Forecast",
           "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
           "kind": "model",
-          "retrievedAt": "2026-12-12T09:12:24.873696Z",
-          "note": "3-day outlook, peak Kp 3.67."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-e75f3476e2",
-      "name": "Aurora over Yellowknife",
-      "description": "OVATION puts auroral visibility at 17% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 13 Dec 21:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        62.454,
-        -114.3718
-      ],
-      "locationHint": "Yellowknife",
-      "country": "Canada",
-      "windowStart": "2026-12-12T09:12:24.873706Z",
-      "windowEnd": "2026-12-15T09:12:24.873706Z",
-      "peak": "2026-12-13T21:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.454,
-      "baseConfidence": 0.42,
-      "lastVerifiedAt": "2026-12-12T09:07:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-12T09:12:24.873691Z",
-          "note": "30-minute nowcast; forecast time 2026-12-12T10:08:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-12T09:12:24.873696Z",
+          "retrievedAt": "2026-12-13T01:50:20.048785Z",
           "note": "3-day outlook, peak Kp 3.67."
         }
       ],
