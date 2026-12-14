@@ -1,25 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T15:38:00.424962Z",
+  "generatedAt": "2026-12-14T06:06:56.868222Z",
   "horizonDays": 7,
   "counts": {
-    "total": 4,
-    "active": 3,
+    "total": 8,
+    "active": 5,
     "byTier": {
-      "1": 2,
+      "1": 4,
+      "2": 2,
       "3": 2
     },
     "byBand": {
-      "high": 2,
-      "medium": 0,
-      "low": 1,
+      "high": 4,
+      "medium": 1,
+      "low": 2,
       "speculative": 1
     },
     "sourced": {
-      "collected": 60,
-      "reconciled": 60,
+      "collected": 62,
+      "reconciled": 62,
       "byTier": {
         "1": 56,
+        "2": 2,
         "3": 2,
         "4": 2
       }
@@ -29,7 +31,7 @@
     {
       "id": "citizen-5c23737ea3",
       "name": "Monarch Overwintering Roosts",
-      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 94% through the typical window, with 114 reports in the last two weeks.",
+      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 95% through the typical window, with 112 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦋",
       "tier": 3,
@@ -45,14 +47,14 @@
       "uncertaintyDays": 14.0,
       "confidence": 0.425,
       "baseConfidence": 0.85,
-      "lastVerifiedAt": "2026-12-13T15:37:53.326340Z",
+      "lastVerifiedAt": "2026-12-14T06:06:54.881881Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=48662",
           "kind": "citizen",
-          "retrievedAt": "2026-12-13T15:37:53.326340Z",
-          "note": "12013 research-grade records in region; peak week 45; 114 in last 14 days."
+          "retrievedAt": "2026-12-14T06:06:54.881881Z",
+          "note": "12018 research-grade records in region; peak week 45; 112 in last 14 days."
         }
       ],
       "sensitivity": "public",
@@ -63,7 +65,7 @@
     {
       "id": "citizen-03be958229",
       "name": "Christmas Island Red Crab Migration",
-      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 90% through the typical window, with 0 reports in the last two weeks.",
+      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 92% through the typical window, with 0 reports in the last two weeks.",
       "category": "Animal Migration",
       "emoji": "🦀",
       "tier": 3,
@@ -79,13 +81,13 @@
       "uncertaintyDays": 8.75,
       "confidence": 0.165,
       "baseConfidence": 0.268,
-      "lastVerifiedAt": "2026-12-13T15:37:53.326340Z",
+      "lastVerifiedAt": "2026-12-14T06:06:54.881881Z",
       "sources": [
         {
           "name": "iNaturalist observations",
           "url": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
           "kind": "citizen",
-          "retrievedAt": "2026-12-13T15:37:53.326340Z",
+          "retrievedAt": "2026-12-14T06:06:54.881881Z",
           "note": "353 research-grade records in region; peak week 48; 0 in last 14 days."
         }
       ],
@@ -113,20 +115,20 @@
       "uncertaintyDays": 0.5,
       "confidence": 0.966,
       "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-13T15:37:45.857867Z",
+      "lastVerifiedAt": "2026-12-14T06:06:49.113007Z",
       "sources": [
         {
           "name": "Meeus, Astronomical Algorithms (2nd ed.)",
           "url": "https://www.willbell.com/math/mc1.htm",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-13T15:37:45.853615Z",
+          "retrievedAt": "2026-12-14T06:06:49.109638Z",
           "note": "Computed locally; no feed involved."
         },
         {
           "name": "IMO Meteor Shower Calendar",
           "url": "https://www.imo.net/resources/calendar/",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-13T15:37:45.853625Z",
+          "retrievedAt": "2026-12-14T06:06:49.109646Z",
           "note": "Peak dates are stable year to year; ZHR is the published nominal rate."
         }
       ],
@@ -134,6 +136,88 @@
       "precision": "point",
       "consent": "",
       "recurrence": "annual"
+    },
+    {
+      "id": "aurora-f421ae1f88",
+      "name": "Aurora over Yellowknife",
+      "description": "OVATION puts auroral visibility at 26% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 14 Dec 21:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        62.454,
+        -114.3718
+      ],
+      "locationHint": "Yellowknife",
+      "country": "Canada",
+      "windowStart": "2026-12-14T06:06:49.307075Z",
+      "windowEnd": "2026-12-17T06:06:49.307075Z",
+      "peak": "2026-12-14T21:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.551,
+      "baseConfidence": 0.51,
+      "lastVerifiedAt": "2026-12-14T05:57:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-14T06:06:49.307061Z",
+          "note": "30-minute nowcast; forecast time 2026-12-14T07:03:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-14T06:06:49.307065Z",
+          "note": "3-day outlook, peak Kp 3.67."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
+    },
+    {
+      "id": "aurora-695cec2eb9",
+      "name": "Aurora over Fairbanks",
+      "description": "OVATION puts auroral visibility at 15% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 14 Dec 21:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        64.8378,
+        -147.7164
+      ],
+      "locationHint": "Fairbanks",
+      "country": "United States",
+      "windowStart": "2026-12-14T06:06:49.307075Z",
+      "windowEnd": "2026-12-17T06:06:49.307075Z",
+      "peak": "2026-12-14T21:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.432,
+      "baseConfidence": 0.4,
+      "lastVerifiedAt": "2026-12-14T05:57:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-14T06:06:49.307061Z",
+          "note": "30-minute nowcast; forecast time 2026-12-14T07:03:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-14T06:06:49.307065Z",
+          "note": "3-day outlook, peak Kp 3.67."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
     },
     {
       "id": "astro-meteor-7f90945ec1",
@@ -154,20 +238,20 @@
       "uncertaintyDays": 0.5,
       "confidence": 0.966,
       "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-13T15:37:45.857874Z",
+      "lastVerifiedAt": "2026-12-14T06:06:49.113013Z",
       "sources": [
         {
           "name": "Meeus, Astronomical Algorithms (2nd ed.)",
           "url": "https://www.willbell.com/math/mc1.htm",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-13T15:37:45.853615Z",
+          "retrievedAt": "2026-12-14T06:06:49.109638Z",
           "note": "Computed locally; no feed involved."
         },
         {
           "name": "IMO Meteor Shower Calendar",
           "url": "https://www.imo.net/resources/calendar/",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-13T15:37:45.853625Z",
+          "retrievedAt": "2026-12-14T06:06:49.109646Z",
           "note": "Peak dates are stable year to year; ZHR is the published nominal rate."
         }
       ],
@@ -175,6 +259,74 @@
       "precision": "point",
       "consent": "",
       "recurrence": "annual"
+    },
+    {
+      "id": "astro-align-eb773f724e",
+      "name": "December Solstice at Newgrange",
+      "description": "For about seventeen minutes after dawn a shaft of light travels the passage to the chamber floor — a 5,200-year-old alignment.",
+      "category": "Cosmic Event",
+      "emoji": "🌅",
+      "tier": 1,
+      "coordinates": [
+        53.6947,
+        -6.4755
+      ],
+      "locationHint": "Newgrange",
+      "country": "Ireland",
+      "windowStart": "2026-12-20T20:50:06.925416Z",
+      "windowEnd": "2026-12-22T20:50:06.925416Z",
+      "peak": "2026-12-21T20:50:06.925416Z",
+      "uncertaintyDays": 0.0,
+      "confidence": 1.0,
+      "baseConfidence": 1.0,
+      "lastVerifiedAt": "2026-12-14T06:06:49.112814Z",
+      "sources": [
+        {
+          "name": "Meeus, Astronomical Algorithms (2nd ed.)",
+          "url": "https://www.willbell.com/math/mc1.htm",
+          "kind": "deterministic",
+          "retrievedAt": "2026-12-14T06:06:49.109638Z",
+          "note": "Computed locally; no feed involved."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "annual, solar"
+    },
+    {
+      "id": "astro-align-99070af1c8",
+      "name": "December Solstice at Karnak Temple",
+      "description": "Sunrise runs the temple's main axis into the sanctuary of Amun-Re.",
+      "category": "Cosmic Event",
+      "emoji": "🏛️",
+      "tier": 1,
+      "coordinates": [
+        25.7188,
+        32.6573
+      ],
+      "locationHint": "Karnak Temple",
+      "country": "Egypt",
+      "windowStart": "2026-12-20T20:50:06.925416Z",
+      "windowEnd": "2026-12-22T20:50:06.925416Z",
+      "peak": "2026-12-21T20:50:06.925416Z",
+      "uncertaintyDays": 0.0,
+      "confidence": 1.0,
+      "baseConfidence": 1.0,
+      "lastVerifiedAt": "2026-12-14T06:06:49.112869Z",
+      "sources": [
+        {
+          "name": "Meeus, Astronomical Algorithms (2nd ed.)",
+          "url": "https://www.willbell.com/math/mc1.htm",
+          "kind": "deterministic",
+          "retrievedAt": "2026-12-14T06:06:49.109638Z",
+          "note": "Computed locally; no feed involved."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "annual, solar"
     }
   ]
 }
