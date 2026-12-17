@@ -1,27 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:04:28.027760Z",
+  "generatedAt": "2026-12-17T04:53:22.965965Z",
   "horizonDays": 7,
   "counts": {
-    "total": 11,
-    "active": 8,
+    "total": 7,
+    "active": 4,
     "byTier": {
-      "1": 4,
-      "2": 5,
-      "3": 2
+      "1": 3,
+      "2": 4
     },
     "byBand": {
-      "high": 4,
-      "medium": 4,
-      "low": 2,
-      "speculative": 1
+      "high": 3,
+      "medium": 1,
+      "low": 3,
+      "speculative": 0
     },
     "sourced": {
-      "collected": 65,
-      "reconciled": 65,
+      "collected": 64,
+      "reconciled": 64,
       "byTier": {
         "1": 56,
-        "2": 5,
+        "2": 4,
         "3": 2,
         "4": 2
       }
@@ -29,118 +28,91 @@
   },
   "events": [
     {
-      "id": "citizen-5c23737ea3",
-      "name": "Monarch Overwintering Roosts",
-      "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 100% through the typical window, with 82 reports in the last two weeks.",
-      "category": "Animal Migration",
-      "emoji": "🦋",
-      "tier": 3,
+      "id": "aurora-b0177550f3",
+      "name": "Aurora over Yellowknife",
+      "description": "OVATION puts auroral visibility at 19% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
       "coordinates": [
-        19.6,
-        -100.3
+        62.454,
+        -114.3718
       ],
-      "locationHint": "Michoacan oyamel forests",
-      "country": "Mexico",
-      "windowStart": "2026-10-22T00:00:00Z",
-      "windowEnd": "2026-12-17T00:00:00Z",
-      "peak": "2026-11-05T00:00:00Z",
-      "uncertaintyDays": 14.0,
-      "confidence": 0.425,
-      "baseConfidence": 0.85,
-      "lastVerifiedAt": "2026-12-16T22:04:24.206581Z",
-      "sources": [
-        {
-          "name": "iNaturalist observations",
-          "url": "https://api.inaturalist.org/v1/observations?taxon_id=48662",
-          "kind": "citizen",
-          "retrievedAt": "2026-12-16T22:04:24.206581Z",
-          "note": "12027 research-grade records in region; peak week 45; 82 in last 14 days."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "regional",
-      "consent": "",
-      "recurrence": "annual, observed"
-    },
-    {
-      "id": "citizen-03be958229",
-      "name": "Christmas Island Red Crab Migration",
-      "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 100% through the typical window, with 0 reports in the last two weeks.",
-      "category": "Animal Migration",
-      "emoji": "🦀",
-      "tier": 3,
-      "coordinates": [
-        -10.4,
-        105.7
-      ],
-      "locationHint": "Christmas Island",
-      "country": "Australia",
-      "windowStart": "2026-11-12T00:00:00Z",
-      "windowEnd": "2026-12-17T00:00:00Z",
-      "peak": "2026-11-26T00:00:00Z",
-      "uncertaintyDays": 8.75,
-      "confidence": 0.165,
-      "baseConfidence": 0.268,
-      "lastVerifiedAt": "2026-12-16T22:04:24.206581Z",
-      "sources": [
-        {
-          "name": "iNaturalist observations",
-          "url": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
-          "kind": "citizen",
-          "retrievedAt": "2026-12-16T22:04:24.206581Z",
-          "note": "353 research-grade records in region; peak week 48; 0 in last 14 days."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "regional",
-      "consent": "",
-      "recurrence": "annual, observed"
-    },
-    {
-      "id": "astro-meteor-f0c7aca1cd",
-      "name": "Geminids Meteor Shower",
-      "description": "Peak rate around 150 meteors/hour under ideal conditions. Dark skies at peak — near-ideal viewing.",
-      "category": "Cosmic Event",
-      "emoji": "☄️",
-      "tier": 1,
-      "coordinates": [
-        -23.0294,
-        -67.7548
-      ],
-      "locationHint": "Atacama Desert (ALMA plateau)",
-      "country": "Chile",
-      "windowStart": "2026-12-11T02:00:00Z",
-      "windowEnd": "2026-12-17T02:00:00Z",
-      "peak": "2026-12-14T02:00:00Z",
+      "locationHint": "Yellowknife",
+      "country": "Canada",
+      "windowStart": "2026-12-17T04:53:12.707225Z",
+      "windowEnd": "2026-12-20T04:53:12.707225Z",
+      "peak": "2026-12-17T09:00:00Z",
       "uncertaintyDays": 0.5,
-      "confidence": 0.966,
-      "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-16T22:04:18.009915Z",
+      "confidence": 0.475,
+      "baseConfidence": 0.44,
+      "lastVerifiedAt": "2026-12-17T04:47:00Z",
       "sources": [
         {
-          "name": "Meeus, Astronomical Algorithms (2nd ed.)",
-          "url": "https://www.willbell.com/math/mc1.htm",
-          "kind": "deterministic",
-          "retrievedAt": "2026-12-16T22:04:18.006864Z",
-          "note": "Computed locally; no feed involved."
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-17T04:53:12.707210Z",
+          "note": "30-minute nowcast; forecast time 2026-12-17T05:58:00Z."
         },
         {
-          "name": "IMO Meteor Shower Calendar",
-          "url": "https://www.imo.net/resources/calendar/",
-          "kind": "deterministic",
-          "retrievedAt": "2026-12-16T22:04:18.006870Z",
-          "note": "Peak dates are stable year to year; ZHR is the published nominal rate."
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-17T04:53:12.707215Z",
+          "note": "3-day outlook, peak Kp 3.67."
         }
       ],
       "sensitivity": "public",
       "precision": "point",
       "consent": "",
-      "recurrence": "annual"
+      "recurrence": "solar-driven, episodic"
     },
     {
-      "id": "aurora-f0b0a5d1d4",
+      "id": "aurora-fe740212fe",
+      "name": "Aurora over Fairbanks",
+      "description": "OVATION puts auroral visibility at 10% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
+      "category": "Atmospheric Phenomenon",
+      "emoji": "🌌",
+      "tier": 2,
+      "coordinates": [
+        64.8378,
+        -147.7164
+      ],
+      "locationHint": "Fairbanks",
+      "country": "United States",
+      "windowStart": "2026-12-17T04:53:12.707225Z",
+      "windowEnd": "2026-12-20T04:53:12.707225Z",
+      "peak": "2026-12-17T09:00:00Z",
+      "uncertaintyDays": 0.5,
+      "confidence": 0.378,
+      "baseConfidence": 0.35,
+      "lastVerifiedAt": "2026-12-17T04:47:00Z",
+      "sources": [
+        {
+          "name": "NOAA SWPC OVATION Aurora Model",
+          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-17T04:53:12.707210Z",
+          "note": "30-minute nowcast; forecast time 2026-12-17T05:58:00Z."
+        },
+        {
+          "name": "NOAA SWPC Planetary K-index Forecast",
+          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+          "kind": "model",
+          "retrievedAt": "2026-12-17T04:53:12.707215Z",
+          "note": "3-day outlook, peak Kp 3.67."
+        }
+      ],
+      "sensitivity": "public",
+      "precision": "point",
+      "consent": "",
+      "recurrence": "solar-driven, episodic"
+    },
+    {
+      "id": "aurora-92df4701c6",
       "name": "Aurora over Tromso",
-      "description": "OVATION puts auroral visibility at 18% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
+      "description": "OVATION puts auroral visibility at 8% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
       "category": "Atmospheric Phenomenon",
       "emoji": "🌌",
       "tier": 2,
@@ -150,26 +122,26 @@
       ],
       "locationHint": "Tromso",
       "country": "Norway",
-      "windowStart": "2026-12-16T22:04:18.201066Z",
-      "windowEnd": "2026-12-19T22:04:18.201066Z",
-      "peak": "2026-12-17T03:00:00Z",
+      "windowStart": "2026-12-17T04:53:12.707225Z",
+      "windowEnd": "2026-12-20T04:53:12.707225Z",
+      "peak": "2026-12-17T09:00:00Z",
       "uncertaintyDays": 0.5,
-      "confidence": 0.464,
-      "baseConfidence": 0.43,
-      "lastVerifiedAt": "2026-12-16T21:57:00Z",
+      "confidence": 0.356,
+      "baseConfidence": 0.33,
+      "lastVerifiedAt": "2026-12-17T04:47:00Z",
       "sources": [
         {
           "name": "NOAA SWPC OVATION Aurora Model",
           "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
           "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201049Z",
-          "note": "30-minute nowcast; forecast time 2026-12-16T23:05:00Z."
+          "retrievedAt": "2026-12-17T04:53:12.707210Z",
+          "note": "30-minute nowcast; forecast time 2026-12-17T05:58:00Z."
         },
         {
           "name": "NOAA SWPC Planetary K-index Forecast",
           "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
           "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201055Z",
+          "retrievedAt": "2026-12-17T04:53:12.707215Z",
           "note": "3-day outlook, peak Kp 3.67."
         }
       ],
@@ -179,132 +151,9 @@
       "recurrence": "solar-driven, episodic"
     },
     {
-      "id": "aurora-0d38d2c7ab",
-      "name": "Aurora over Abisko",
-      "description": "OVATION puts auroral visibility at 18% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        68.3494,
-        18.8303
-      ],
-      "locationHint": "Abisko",
-      "country": "Sweden",
-      "windowStart": "2026-12-16T22:04:18.201066Z",
-      "windowEnd": "2026-12-19T22:04:18.201066Z",
-      "peak": "2026-12-17T03:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.464,
-      "baseConfidence": 0.43,
-      "lastVerifiedAt": "2026-12-16T21:57:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201049Z",
-          "note": "30-minute nowcast; forecast time 2026-12-16T23:05:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201055Z",
-          "note": "3-day outlook, peak Kp 3.67."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-93347a3be9",
-      "name": "Aurora over Rovaniemi",
-      "description": "OVATION puts auroral visibility at 17% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        66.5039,
-        25.7294
-      ],
-      "locationHint": "Rovaniemi",
-      "country": "Finland",
-      "windowStart": "2026-12-16T22:04:18.201066Z",
-      "windowEnd": "2026-12-19T22:04:18.201066Z",
-      "peak": "2026-12-17T03:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.454,
-      "baseConfidence": 0.42,
-      "lastVerifiedAt": "2026-12-16T21:57:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201049Z",
-          "note": "30-minute nowcast; forecast time 2026-12-16T23:05:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201055Z",
-          "note": "3-day outlook, peak Kp 3.67."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-5d404e30d3",
-      "name": "Aurora over Murmansk",
-      "description": "OVATION puts auroral visibility at 17% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-      "category": "Atmospheric Phenomenon",
-      "emoji": "🌌",
-      "tier": 2,
-      "coordinates": [
-        68.9585,
-        33.0827
-      ],
-      "locationHint": "Murmansk",
-      "country": "Russia",
-      "windowStart": "2026-12-16T22:04:18.201066Z",
-      "windowEnd": "2026-12-19T22:04:18.201066Z",
-      "peak": "2026-12-17T03:00:00Z",
-      "uncertaintyDays": 0.5,
-      "confidence": 0.454,
-      "baseConfidence": 0.42,
-      "lastVerifiedAt": "2026-12-16T21:57:00Z",
-      "sources": [
-        {
-          "name": "NOAA SWPC OVATION Aurora Model",
-          "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201049Z",
-          "note": "30-minute nowcast; forecast time 2026-12-16T23:05:00Z."
-        },
-        {
-          "name": "NOAA SWPC Planetary K-index Forecast",
-          "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-          "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201055Z",
-          "note": "3-day outlook, peak Kp 3.67."
-        }
-      ],
-      "sensitivity": "public",
-      "precision": "point",
-      "consent": "",
-      "recurrence": "solar-driven, episodic"
-    },
-    {
-      "id": "aurora-e2f3b4fed7",
+      "id": "aurora-bdbd8fb25e",
       "name": "Aurora over Reykjavik",
-      "description": "OVATION puts auroral visibility at 14% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
+      "description": "OVATION puts auroral visibility at 8% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
       "category": "Atmospheric Phenomenon",
       "emoji": "🌌",
       "tier": 2,
@@ -314,26 +163,26 @@
       ],
       "locationHint": "Reykjavik",
       "country": "Iceland",
-      "windowStart": "2026-12-16T22:04:18.201066Z",
-      "windowEnd": "2026-12-19T22:04:18.201066Z",
-      "peak": "2026-12-17T03:00:00Z",
+      "windowStart": "2026-12-17T04:53:12.707225Z",
+      "windowEnd": "2026-12-20T04:53:12.707225Z",
+      "peak": "2026-12-17T09:00:00Z",
       "uncertaintyDays": 0.5,
-      "confidence": 0.421,
-      "baseConfidence": 0.39,
-      "lastVerifiedAt": "2026-12-16T21:57:00Z",
+      "confidence": 0.356,
+      "baseConfidence": 0.33,
+      "lastVerifiedAt": "2026-12-17T04:47:00Z",
       "sources": [
         {
           "name": "NOAA SWPC OVATION Aurora Model",
           "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
           "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201049Z",
-          "note": "30-minute nowcast; forecast time 2026-12-16T23:05:00Z."
+          "retrievedAt": "2026-12-17T04:53:12.707210Z",
+          "note": "30-minute nowcast; forecast time 2026-12-17T05:58:00Z."
         },
         {
           "name": "NOAA SWPC Planetary K-index Forecast",
           "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
           "kind": "model",
-          "retrievedAt": "2026-12-16T22:04:18.201055Z",
+          "retrievedAt": "2026-12-17T04:53:12.707215Z",
           "note": "3-day outlook, peak Kp 3.67."
         }
       ],
@@ -361,20 +210,20 @@
       "uncertaintyDays": 0.5,
       "confidence": 0.966,
       "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-16T22:04:18.009920Z",
+      "lastVerifiedAt": "2026-12-17T04:53:12.577546Z",
       "sources": [
         {
           "name": "Meeus, Astronomical Algorithms (2nd ed.)",
           "url": "https://www.willbell.com/math/mc1.htm",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-16T22:04:18.006864Z",
+          "retrievedAt": "2026-12-17T04:53:12.572637Z",
           "note": "Computed locally; no feed involved."
         },
         {
           "name": "IMO Meteor Shower Calendar",
           "url": "https://www.imo.net/resources/calendar/",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-16T22:04:18.006870Z",
+          "retrievedAt": "2026-12-17T04:53:12.572644Z",
           "note": "Peak dates are stable year to year; ZHR is the published nominal rate."
         }
       ],
@@ -402,13 +251,13 @@
       "uncertaintyDays": 0.0,
       "confidence": 1.0,
       "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-16T22:04:18.009743Z",
+      "lastVerifiedAt": "2026-12-17T04:53:12.577162Z",
       "sources": [
         {
           "name": "Meeus, Astronomical Algorithms (2nd ed.)",
           "url": "https://www.willbell.com/math/mc1.htm",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-16T22:04:18.006864Z",
+          "retrievedAt": "2026-12-17T04:53:12.572637Z",
           "note": "Computed locally; no feed involved."
         }
       ],
@@ -436,13 +285,13 @@
       "uncertaintyDays": 0.0,
       "confidence": 1.0,
       "baseConfidence": 1.0,
-      "lastVerifiedAt": "2026-12-16T22:04:18.009791Z",
+      "lastVerifiedAt": "2026-12-17T04:53:12.577289Z",
       "sources": [
         {
           "name": "Meeus, Astronomical Algorithms (2nd ed.)",
           "url": "https://www.willbell.com/math/mc1.htm",
           "kind": "deterministic",
-          "retrievedAt": "2026-12-16T22:04:18.006864Z",
+          "retrievedAt": "2026-12-17T04:53:12.572637Z",
           "note": "Computed locally; no feed involved."
         }
       ],

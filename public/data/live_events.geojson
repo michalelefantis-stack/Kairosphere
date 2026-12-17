@@ -3,82 +3,57 @@
   "features": [
     {
       "type": "Feature",
-      "id": "citizen-5c23737ea3",
+      "id": "aurora-b0177550f3",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.3,
-          19.6
+          -114.3718,
+          62.454
         ]
       },
       "properties": {
-        "name": "Monarch Overwintering Roosts",
-        "emoji": "🦋",
-        "category": "Animal Migration",
-        "categoryLabel": "Animal Migration",
-        "description": "Hundreds of millions of monarchs clustering on oyamel fir, dense enough to bend the branches. Underway — roughly 100% through the typical window, with 82 reports in the last two weeks.",
-        "locationHint": "Michoacan oyamel forests",
-        "geocodedAddress": "Mexico",
-        "sourceUrl": "https://api.inaturalist.org/v1/observations?taxon_id=48662",
-        "startUtc": "2026-10-22T00:00:00Z",
-        "endUtc": "2026-12-17T00:00:00Z",
-        "confidence": 0.425,
+        "name": "Aurora over Yellowknife",
+        "emoji": "🌌",
+        "category": "Atmospheric Phenomenon",
+        "categoryLabel": "Atmospheric Phenomenon",
+        "description": "OVATION puts auroral visibility at 19% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Yellowknife",
+        "geocodedAddress": "Canada",
+        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+        "startUtc": "2026-12-17T04:53:12.707225Z",
+        "endUtc": "2026-12-20T04:53:12.707225Z",
+        "confidence": 0.475,
         "isWithinLiveWindow": true
       }
     },
     {
       "type": "Feature",
-      "id": "citizen-03be958229",
+      "id": "aurora-fe740212fe",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          105.7,
-          -10.4
+          -147.7164,
+          64.8378
         ]
       },
       "properties": {
-        "name": "Christmas Island Red Crab Migration",
-        "emoji": "🦀",
-        "category": "Animal Migration",
-        "categoryLabel": "Animal Migration",
-        "description": "Around 50 million crabs cross the island to spawn, triggered by the first heavy rains and timed to a specific lunar phase. Underway — roughly 100% through the typical window, with 0 reports in the last two weeks.",
-        "locationHint": "Christmas Island",
-        "geocodedAddress": "Australia",
-        "sourceUrl": "https://api.inaturalist.org/v1/observations?taxon_id=123100",
-        "startUtc": "2026-11-12T00:00:00Z",
-        "endUtc": "2026-12-17T00:00:00Z",
-        "confidence": 0.165,
+        "name": "Aurora over Fairbanks",
+        "emoji": "🌌",
+        "category": "Atmospheric Phenomenon",
+        "categoryLabel": "Atmospheric Phenomenon",
+        "description": "OVATION puts auroral visibility at 10% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Fairbanks",
+        "geocodedAddress": "United States",
+        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+        "startUtc": "2026-12-17T04:53:12.707225Z",
+        "endUtc": "2026-12-20T04:53:12.707225Z",
+        "confidence": 0.378,
         "isWithinLiveWindow": true
       }
     },
     {
       "type": "Feature",
-      "id": "astro-meteor-f0c7aca1cd",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -67.7548,
-          -23.0294
-        ]
-      },
-      "properties": {
-        "name": "Geminids Meteor Shower",
-        "emoji": "☄️",
-        "category": "Cosmic Event",
-        "categoryLabel": "Cosmic Event",
-        "description": "Peak rate around 150 meteors/hour under ideal conditions. Dark skies at peak — near-ideal viewing.",
-        "locationHint": "Atacama Desert (ALMA plateau)",
-        "geocodedAddress": "Chile",
-        "sourceUrl": "https://www.willbell.com/math/mc1.htm",
-        "startUtc": "2026-12-11T02:00:00Z",
-        "endUtc": "2026-12-17T02:00:00Z",
-        "confidence": 0.966,
-        "isWithinLiveWindow": true
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "aurora-f0b0a5d1d4",
+      "id": "aurora-92df4701c6",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -91,94 +66,19 @@
         "emoji": "🌌",
         "category": "Atmospheric Phenomenon",
         "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 18% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
+        "description": "OVATION puts auroral visibility at 8% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
         "locationHint": "Tromso",
         "geocodedAddress": "Norway",
         "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-16T22:04:18.201066Z",
-        "endUtc": "2026-12-19T22:04:18.201066Z",
-        "confidence": 0.464,
+        "startUtc": "2026-12-17T04:53:12.707225Z",
+        "endUtc": "2026-12-20T04:53:12.707225Z",
+        "confidence": 0.356,
         "isWithinLiveWindow": true
       }
     },
     {
       "type": "Feature",
-      "id": "aurora-0d38d2c7ab",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.8303,
-          68.3494
-        ]
-      },
-      "properties": {
-        "name": "Aurora over Abisko",
-        "emoji": "🌌",
-        "category": "Atmospheric Phenomenon",
-        "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 18% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Abisko",
-        "geocodedAddress": "Sweden",
-        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-16T22:04:18.201066Z",
-        "endUtc": "2026-12-19T22:04:18.201066Z",
-        "confidence": 0.464,
-        "isWithinLiveWindow": true
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "aurora-93347a3be9",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.7294,
-          66.5039
-        ]
-      },
-      "properties": {
-        "name": "Aurora over Rovaniemi",
-        "emoji": "🌌",
-        "category": "Atmospheric Phenomenon",
-        "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 17% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Rovaniemi",
-        "geocodedAddress": "Finland",
-        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-16T22:04:18.201066Z",
-        "endUtc": "2026-12-19T22:04:18.201066Z",
-        "confidence": 0.454,
-        "isWithinLiveWindow": true
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "aurora-5d404e30d3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.0827,
-          68.9585
-        ]
-      },
-      "properties": {
-        "name": "Aurora over Murmansk",
-        "emoji": "🌌",
-        "category": "Atmospheric Phenomenon",
-        "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 17% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Murmansk",
-        "geocodedAddress": "Russia",
-        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-16T22:04:18.201066Z",
-        "endUtc": "2026-12-19T22:04:18.201066Z",
-        "confidence": 0.454,
-        "isWithinLiveWindow": true
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "aurora-e2f3b4fed7",
+      "id": "aurora-bdbd8fb25e",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -191,13 +91,13 @@
         "emoji": "🌌",
         "category": "Atmospheric Phenomenon",
         "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 14% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 03:00 UTC. Clear skies and darkness still decide it.",
+        "description": "OVATION puts auroral visibility at 8% overhead tonight. Planetary Kp is forecast to peak near 3.67 on 17 Dec 09:00 UTC. Clear skies and darkness still decide it.",
         "locationHint": "Reykjavik",
         "geocodedAddress": "Iceland",
         "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-16T22:04:18.201066Z",
-        "endUtc": "2026-12-19T22:04:18.201066Z",
-        "confidence": 0.421,
+        "startUtc": "2026-12-17T04:53:12.707225Z",
+        "endUtc": "2026-12-20T04:53:12.707225Z",
+        "confidence": 0.356,
         "isWithinLiveWindow": true
       }
     },
