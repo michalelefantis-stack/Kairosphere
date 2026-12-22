@@ -75,31 +75,6 @@
         "confidence": 1.0,
         "isWithinLiveWindow": true
       }
-    },
-    {
-      "type": "Feature",
-      "id": "aurora-d7ca926951",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.3718,
-          62.454
-        ]
-      },
-      "properties": {
-        "name": "Aurora over Yellowknife",
-        "emoji": "🌌",
-        "category": "Atmospheric Phenomenon",
-        "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 10% overhead tonight. Planetary Kp is forecast to peak near 5 on 24 Dec 03:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Yellowknife",
-        "geocodedAddress": "Canada",
-        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-22T05:46:38.278285Z",
-        "endUtc": "2026-12-25T05:46:38.278285Z",
-        "confidence": 0.378,
-        "isWithinLiveWindow": true
-      }
     }
   ]
 }
