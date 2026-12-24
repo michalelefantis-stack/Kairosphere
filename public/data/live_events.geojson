@@ -3,51 +3,26 @@
   "features": [
     {
       "type": "Feature",
-      "id": "aurora-d1c9ed345b",
+      "id": "aurora-52d2a807e1",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.7294,
-          66.5039
+          -21.9426,
+          64.1466
         ]
       },
       "properties": {
-        "name": "Aurora over Rovaniemi",
+        "name": "Aurora over Reykjavik",
         "emoji": "🌌",
         "category": "Atmospheric Phenomenon",
         "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 44% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Rovaniemi",
-        "geocodedAddress": "Finland",
+        "description": "OVATION puts auroral visibility at 23% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Reykjavik",
+        "geocodedAddress": "Iceland",
         "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-24T19:48:15.705541Z",
-        "endUtc": "2026-12-27T19:48:15.705541Z",
-        "confidence": 0.745,
-        "isWithinLiveWindow": true
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "aurora-740aedc56d",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.0827,
-          68.9585
-        ]
-      },
-      "properties": {
-        "name": "Aurora over Murmansk",
-        "emoji": "🌌",
-        "category": "Atmospheric Phenomenon",
-        "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 44% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Murmansk",
-        "geocodedAddress": "Russia",
-        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-24T19:48:15.705541Z",
-        "endUtc": "2026-12-27T19:48:15.705541Z",
-        "confidence": 0.745,
+        "startUtc": "2026-12-24T23:56:07.921334Z",
+        "endUtc": "2026-12-27T23:56:07.921334Z",
+        "confidence": 0.518,
         "isWithinLiveWindow": true
       }
     },
@@ -66,13 +41,13 @@
         "emoji": "🌌",
         "category": "Atmospheric Phenomenon",
         "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 43% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
+        "description": "OVATION puts auroral visibility at 16% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
         "locationHint": "Tromso",
         "geocodedAddress": "Norway",
         "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-24T19:48:15.705541Z",
-        "endUtc": "2026-12-27T19:48:15.705541Z",
-        "confidence": 0.735,
+        "startUtc": "2026-12-24T23:56:07.921334Z",
+        "endUtc": "2026-12-27T23:56:07.921334Z",
+        "confidence": 0.443,
         "isWithinLiveWindow": true
       }
     },
@@ -91,38 +66,63 @@
         "emoji": "🌌",
         "category": "Atmospheric Phenomenon",
         "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 43% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
+        "description": "OVATION puts auroral visibility at 16% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
         "locationHint": "Abisko",
         "geocodedAddress": "Sweden",
         "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-24T19:48:15.705541Z",
-        "endUtc": "2026-12-27T19:48:15.705541Z",
-        "confidence": 0.735,
+        "startUtc": "2026-12-24T23:56:07.921334Z",
+        "endUtc": "2026-12-27T23:56:07.921334Z",
+        "confidence": 0.443,
         "isWithinLiveWindow": true
       }
     },
     {
       "type": "Feature",
-      "id": "aurora-52d2a807e1",
+      "id": "aurora-d1c9ed345b",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -21.9426,
-          64.1466
+          25.7294,
+          66.5039
         ]
       },
       "properties": {
-        "name": "Aurora over Reykjavik",
+        "name": "Aurora over Rovaniemi",
         "emoji": "🌌",
         "category": "Atmospheric Phenomenon",
         "categoryLabel": "Atmospheric Phenomenon",
-        "description": "OVATION puts auroral visibility at 28% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
-        "locationHint": "Reykjavik",
-        "geocodedAddress": "Iceland",
+        "description": "OVATION puts auroral visibility at 15% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Rovaniemi",
+        "geocodedAddress": "Finland",
         "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
-        "startUtc": "2026-12-24T19:48:15.705541Z",
-        "endUtc": "2026-12-27T19:48:15.705541Z",
-        "confidence": 0.573,
+        "startUtc": "2026-12-24T23:56:07.921334Z",
+        "endUtc": "2026-12-27T23:56:07.921334Z",
+        "confidence": 0.432,
+        "isWithinLiveWindow": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aurora-740aedc56d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0827,
+          68.9585
+        ]
+      },
+      "properties": {
+        "name": "Aurora over Murmansk",
+        "emoji": "🌌",
+        "category": "Atmospheric Phenomenon",
+        "categoryLabel": "Atmospheric Phenomenon",
+        "description": "OVATION puts auroral visibility at 13% overhead tonight. Planetary Kp is forecast to peak near 4.67 on 25 Dec 00:00 UTC. Clear skies and darkness still decide it.",
+        "locationHint": "Murmansk",
+        "geocodedAddress": "Russia",
+        "sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+        "startUtc": "2026-12-24T23:56:07.921334Z",
+        "endUtc": "2026-12-27T23:56:07.921334Z",
+        "confidence": 0.41,
         "isWithinLiveWindow": true
       }
     }
